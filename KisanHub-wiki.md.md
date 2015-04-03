@@ -1,4 +1,4 @@
-![z](/home/ataral/Documents/miscellaneous/images/Screenshot from 2015-03-30 11:42:41.png)##KisanHub : Cloud based software
+##KisanHub : Cloud based software
 
 KisanHub is decision support tool which is integrated data analytics and monitoring for farmers and growers.
 
@@ -18,8 +18,6 @@ KisanHub is decision support tool which is integrated data analytics and monitor
 Our vision is to make KisanHub as an operating system of the farm and aggregate every single key piece of data to help farmers take better agronomic and/or business decisions.
 
 ####KisanHub has six applications
-
-![alt text](/home/ataral/Documents/miscellaneous/images/Link to Screenshot from 2015-03-30 11:42:41.png)
 
 * [Field and Crop Recording](field and crop recording app)
 * [Weather](weather)

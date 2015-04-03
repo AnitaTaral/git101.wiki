@@ -20,6 +20,11 @@ The actual weather data is provided based on data from **forecast.io**(meterolog
 
 It provides actual daily weather information of last one month for individual fields.
 
-It provides the graphical representation of the all weather parameters for last one month.
+It provides the graphical representation of the all weather parameters for last one month. 
+
+Weather parameters are temperature, relative humidity, atmospheric pressure, precipitation, sunshine and reference evapotranspiration. 
 
 ###Provides regional weather information: Regional Climate
+Regional climate provided based on data from **Uk Meterological Office**.
+
+It provides monthly and annual summary of weather data.

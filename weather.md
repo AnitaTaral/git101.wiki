@@ -13,7 +13,7 @@ The actual and forecast weather information is provided from two different data 
 #####Predicted weather information: Forecast
 The forecast is provided based on data from **Norwegian Meterological Institute**.
 
-It gives weather information of individual field for next five days. 
+It gives weather information for individual field for next five days. 
 
 ##### Actual weather information: Actual
 The actual weather data is provided based on data from **forecast.io**(meterological institute)

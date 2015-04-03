@@ -11,8 +11,8 @@ Weather application provides hourly field-level updates & five-day forecasts on 
 The actual and forecast weather information is provided from two different data providers. This helps farmers to plan their day-to-day field activities.
 
 #####Predicted weather information: Forecast
-The forecast is provided based on data from >Norwegian Meterological Institute.
+The forecast is provided based on data from **Norwegian Meterological Institute**.
 It gives weather information of individual field for next five days. 
 
 ##### Actual weather information: Actual
-The actual weather data is provided based on data from forecast.io(meterological institute)
+The actual weather data is provided based on data from **forecast.io**(meterological institute)

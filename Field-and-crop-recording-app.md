@@ -18,7 +18,7 @@ This  application helps a farmer to keep records of farming operations and summa
 
 #header
 
-###Keep records about credentials of the farm: Farm
+#Keep records about credentials of the farm: Farm
 
 It  consist of following features:-
 

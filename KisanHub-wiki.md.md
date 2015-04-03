@@ -19,9 +19,9 @@ Our vision is to make KisanHub as an operating system of the farm and aggregate 
 
 ####KisanHub has six applications
 
-[Field and Crop Recording](field and crop recording app)
-[Weather](weather)
-[Water Management](water management)
-[Markets](markets)
-[Trends](trends)
-[Account Settings](account settings)
+* [Field and Crop Recording](field and crop recording app)
+* [Weather](weather)
+* [Water Management](water management)
+* [Markets](markets)
+* [Trends](trends)
+* [Account Settings](account settings)

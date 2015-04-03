@@ -2,7 +2,7 @@
 
 This  application helps a farmer to keep records of farming operations and summaries expenses required for them.
 
-[Link to Header](#header)
+[Link to Header](#Keep records about credentials of the farm: Farm)
 
 ### The field and crop recording application has the following features:-
 
@@ -15,8 +15,6 @@ This  application helps a farmer to keep records of farming operations and summa
 4. Farm equipment
 
 5. Reports
-
-#header
 
 #Keep records about credentials of the farm: Farm
 

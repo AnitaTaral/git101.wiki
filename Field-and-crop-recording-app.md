@@ -4,15 +4,11 @@ This  application helps a farmer to keep records of farming operations and summa
 
 ### The field and crop recording application has the following features:-
 
-[1. Farm](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-records-about-credentials-of-the-farm-farm)
-
-[2. Field](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-information-about-field-operations-field)
-
-[3. Inventory](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#store-the-information-about-quantity-of-products-stored-and-warehouses-inventory)
-
-[4. Farm equipment](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-details- about-farm-equipments-used-farm-equipment)
-
-[5. Reports](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#summary-of-farm-details-crop-rotation-and-expenses-reports)
+1. [Farm](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-records-about-credentials-of-the-farm-farm)
+2. [Field](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-information-about-field-operations-field)
+3. [Inventory](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#store-the-information-about-quantity-of-products-stored-and-warehouses-inventory)
+4. [Farm equipment](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-details- about-farm-equipments-used-farm-equipment)
+5. [Reports](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#summary-of-farm-details-crop-rotation-and-expenses-reports)
 
 ###Keep records about credentials of the farm: Farm
 

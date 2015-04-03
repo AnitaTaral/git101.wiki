@@ -15,7 +15,7 @@ KisanHub is decision support tool which is integrated data analytics and monitor
 ###Vision:-
 Our vision is to make KisanHub as an operating system of the farm and aggregate every single key piece of data to help farmers take better agronomic and/or business decisions.
 
-"The philosophy behind KisanHub is simple –do something meaningful and useful for the farming community to help it operate efficiently."
+**"The philosophy behind KisanHub is simple –do something meaningful and useful for the farming community to help it operate efficiently."**
 
 ####KisanHub has six applications
 

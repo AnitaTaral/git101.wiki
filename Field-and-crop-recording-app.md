@@ -18,11 +18,11 @@ This  application helps a farmer to keep records of farming operations and summa
 
 It  consist of following features:-
 
-* Add and Edit
-* Profile
-* Assurance
-* Emergency
-* Settings
+* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#create-farm-on-google-map-add-and-edit)
+* [Profile](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-details-about-a-farmer-profile)
+* [Assurance](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#details-about-farm-certification-assurance)
+* [Emergency](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-records-of-emergency-contact-details-emergency)
+* [Settings](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#details-about-farm-staff-and-warehouses-settings)
 
 #####Create farm on Google map: Add and Edit
 

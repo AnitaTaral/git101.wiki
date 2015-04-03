@@ -1,10 +1,10 @@
 ##Field and Crop Recording Application
 
-This  application helps a farmer to keep records of farming operations and summarise expenses required for them.
+This  application helps a farmer to keep records of farming operations and summaries expenses required for them.
 
 ### The field and crop recording application has the following features:-
 
-1. [Farm](###Keep records about credentials of the farm: Farm)
+1. [Farm](field and crop recording app.md###Keep records about credentials of the farm: Farm)
 2. Field
 3. Inventory
 4. Farm equipment

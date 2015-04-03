@@ -19,6 +19,8 @@ Our vision is to make KisanHub as an operating system of the farm and aggregate 
 
 ####KisanHub has six applications
 
+![alt text](/home/ataral/Documents/miscellaneous/images/Link to Screenshot from 2015-03-30 11:42:41.png)
+
 * [Field and Crop Recording](field and crop recording app)
 * [Weather](weather)
 * [Water Management](water management)

@@ -16,13 +16,13 @@ It  consist of following features:-
 * Emergency
 * Settings
 
-#####Create farm on google map: Add and Edit
+#####Create farm on Google map: Add and Edit
 
 Here the facility is provided to add farm by using the navigation mark on google map. Once farm is added it gives the location details of the farm i.e. latitude, longitude and elevation.
 
 #####Keep details about a farmer: Profile
 
-Profile helps to keep all the details about a farmer (For example:- farmer name, Twiitter id, website, achievements, about produce and logo).
+Profile helps to keep all the details about a farmer (For example:- farmer name, Twitter id, website, achievements, about produce and logo).
 
 #####Details about farm certification: Assurance
 
@@ -82,7 +82,7 @@ It keeps the information about warehouses where various products are stored. It 
 
 It records the purchase details and size, date of purchase, number of units purchased, weight or volume per unit and price per unit. It also records other details such as supplier and warehouse reference number.
 
-#####Keep information about Pesticide product: Pesticide product
+#####Keep information about pesticide product: Pesticide product
 
 It records the purchase details and size, date of purchase, number of units purchased, weight or volume per unit and price per unit. It also records other details such as supplier and warehouse reference number.
 

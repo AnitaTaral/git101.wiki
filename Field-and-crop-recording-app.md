@@ -12,7 +12,7 @@ This  application helps a farmer to keep records of farming operations and summa
 
 [4. Farm equipment](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-details- about-farm-equipments-used-farm-equipment)
 
-[5. Reports](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#summary-of-farm-details,-crop-rotation-and-expenses-reports)
+[5. Reports](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#summary-of-farm-details-crop-rotation-and-expenses-reports)
 
 ###Keep records about credentials of the farm: Farm
 

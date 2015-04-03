@@ -22,7 +22,7 @@ It  consist of following features:-
 
 #####Create farm on Google map: Add and Edit
 
-Here the facility is provided to add farm by using the navigation mark on google map. Once farm is added it gives the location details of the farm i.e. latitude, longitude and elevation.
+Here the facility is provided to add farm by using the navigation mark on Google map. Once farm is added it gives the location details of the farm i.e. latitude, longitude and elevation.
 
 #####Keep details about a farmer: Profile
 
@@ -55,7 +55,7 @@ Field has the following features:-
 
 #####Create field boundaries: Add and Edit
 
-Here the facility is provided to draw the field boundaries. It records the area of field and soil type. Here the option is provided to keep the records of the soil analysis results. The soil analysis results consist of rootzone depth, electrical conductivity, cation exchange capacity, bulk density and various nutrient content of the soil. Soil analysis results helps for the irrigation and fertilizer application.
+Here the facility is provided to draw the field boundaries. It records the area of field and soil type. Here the option is provided to keep the records of the soil analysis results. The soil analysis results consist of root-zone depth, electrical conductivity, cation exchange capacity, bulk density and various nutrient content of the soil. Soil analysis results helps for the irrigation and fertilizer application.
 
 #####Details about sowing operation: Crop
 
@@ -131,7 +131,7 @@ It gives the season, type of the fertiliser used and the quantity consumed.
 
 #####Information about the investment: Expense
 
-It gives the cropwise expense required for the planting, fertilizer and pesticide. Expense summary helps to manage financing budget. 
+It gives the crop-wise expense required for the planting, fertilizer and pesticide. Expense summary helps to manage financing budget. 
 
 
 

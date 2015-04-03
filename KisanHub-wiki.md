@@ -25,5 +25,3 @@ Our vision is to make KisanHub as an operating system of the farm and aggregate 
 * [Markets](markets)
 * [Trends](trends)
 * [Account Settings](account settings)
-
-[[/home/ataral/Link to Screenshot from 2015-04-03 17:04:38.png]]

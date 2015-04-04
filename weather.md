@@ -1,6 +1,6 @@
 ## Weather Application
 
-Weather application provides hourly field-level updates & five-day forecasts on rainfall, temperature, humidity,wind speed, cloud cover and dew point.
+Weather application provides hourly field-level updates & five-day forecasts on rainfall, temperature, humidity,wind speed, cloud cover and dew point. Users can export weather data in csv or pdf format.
 
 ### The weather application has the following features:-
 
@@ -28,3 +28,7 @@ Weather parameters are temperature, relative humidity, atmospheric pressure, pre
 Regional climate provided based on data from **Uk Meterological Office**.
 
 It provides monthly and annual summary of weather data.
+
+#####Annual summary:- It provides the regional climate data for historical years. It may provide data as annual or season-wise(autumn, spring, summer, winter).
+
+#####Monthly summary:- It provides month-wise information about regional climate.

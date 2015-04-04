@@ -29,6 +29,6 @@ Regional climate provided based on data from **Uk Meterological Office**.
 
 It provides monthly and annual summary of weather data.
 
-#####Annual summary:- It provides the regional climate data for historical years. It may provide data as annual or season-wise(autumn, spring, summer, winter).
+**Annual summary:-** It provides the regional climate data for historical years. It may provide data as annual or season-wise(autumn, spring, summer, winter).
 
-#####Monthly summary:- It provides month-wise information about regional climate.
+**Monthly summary:-** It provides month-wise information about regional climate.

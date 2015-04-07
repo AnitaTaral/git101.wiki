@@ -48,10 +48,10 @@ It keeps the information of a farm staff, weather station and warehouses used.
 
 Field has the following features:-
 
-* Add and Edit
-* Crop
-* Recommendation
-* Operation
+* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#create-field-boundaries-add-and-edit)
+* [Crop](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-sowing-operation-crop)
+* [Recommendation](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-products-recommended-during-farming-operations-recommendation)
+* [Operation](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-all-farming-operations-operation)
 
 #####Create field boundaries: Add and Edit
 
@@ -73,10 +73,10 @@ It keeps the records of all the operations consisting of sowing, irrigation, fer
 
 Inventory stores the information about the quantity of products (seed, fertiliser and pesticide) stored and warehouses. It consist of the following features:-
 
-* Add and Edit store
-* Fertiliser product
-* Pesticide product
-* Seed  
+* [Add and Edit store](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-warehouses-where-products-are-stored-add-and-edit-store)
+* [Fertiliser product](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-fertiliser-product-fertiliser-product)
+* [Pesticide product](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-pesticide-product-pesticide-product)
+* [Seed](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-seed-seed)
 
 #####Keep information about warehouses where products are stored: Add and Edit store
 
@@ -98,8 +98,8 @@ It records the purchase details and size, date of purchase, number of units purc
 
 It keeps all details about a farm equipments used in the field. It consist of following features:-
 
-* Add and Edit
-* Maintenance
+* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-farm-equipments-add-and-edit)
+* [Maintenance](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-maintenance-of-farm-equipment-maintenance)
 
 #####Keep information about farm equipments: Add and Edit
 
@@ -112,10 +112,14 @@ It records the type, registration number, capacity, power required, supplier, da
 
 It consist of following features:-
 
-* Farm
-* Crop Rotation
-* Fertiliser
-* Expense
+* [Farm](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#all-details-about-farm-and-fields-farm)
+* [Crop Rotation](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#give-information-about-cropping-pattern-crop-rotation)
+* [Fertiliser](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-fertiliser-used-fertiliser)
+* [Expense](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#information-about-the-investment-expense)
+
+
+
+
 
 #####All details about farm and fields: Farm
 

@@ -29,5 +29,10 @@ Weather application provides hourly field-level updates & five-day forecasts on 
 
 Water management application consist of soil water balance model (SWBM). It provides information about daily irrigation requirement of field.
 * [Markets](markets)
+
+Markets application provides information about future prices, demand and supply of commodity. It also provides the monthly report of World Agricultural Demand and Supply Estimates (WASDE).
 * [Trends](trends)
+
 * [Account Settings](account settings)
+
+This application helps to users to create his account credentials such as username and password.

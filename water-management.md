@@ -13,14 +13,17 @@ It provides information about parameters such as soil moisture depletion, effect
 ###Keep records about models to be used: SWBM options
 It keep the records about the model which is used for different parameters such as:-
 * Root growth:- 
+
                 a. Sigmoidal model
                 b. Linear model
 
 * Crop stress:-
+
                 a. Logarithmic model
                 b. Linear model
 
 * Effective rainfall:-
+
                 a. Fixed percentage
                 b. USDA SCS
 

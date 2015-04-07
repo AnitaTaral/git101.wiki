@@ -20,8 +20,11 @@ Our vision is to make KisanHub as an operating system of the farm and aggregate 
 ####KisanHub has six applications
 
 * [Field and Crop Recording](field and crop recording app)
+This  application helps a farmer to keep records of farming operations and summaries expenses required for them.
 * [Weather](weather)
+Weather application provides hourly field-level updates & five-day forecasts on rainfall, temperature, humidity,wind speed, cloud cover and dew point. Users can export weather data in csv or pdf format.
 * [Water Management](water management)
+Water management application consist of soil water balance model (SWBM). It provides information about daily irrigation requirement of field.
 * [Markets](markets)
 * [Trends](trends)
 * [Account Settings](account settings)

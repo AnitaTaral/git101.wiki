@@ -32,6 +32,7 @@ Water management application consist of soil water balance model (SWBM). It prov
 
 Markets application provides information about future prices, demand and supply of commodity. It also provides the monthly report of World Agricultural Demand and Supply Estimates (WASDE).
 * [Trends](trends)
+Trends provides news about agricultural commodities, weather and agronomy. It also provides twitter blogs related to agriculture.
 
 * [Account Settings](account settings)
 

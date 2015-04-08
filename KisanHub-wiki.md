@@ -37,4 +37,4 @@ Trends provides news about agricultural commodities, weather and agronomy. It al
 
 * [Account Settings](account settings)
 
-This application helps to users to create his account credentials such as username,password, profile and permissions to other users.
+This application helps to users to create his account credentials such as username, password, profile and permissions to other users.

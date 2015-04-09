@@ -16,5 +16,6 @@ SMD is the percentage of the maximum amount of water the soil can hold that has 
 So, "65% depletion" means that 65% of the soil's total water capacity has been used. In other words, 65% of the water that was present in the soil when it was saturated is now gone. At 65% depletion, there is 35% available water remaining.
 
 These numbers are important because different plants start to suffer stress at different soil moisture levels. Recommended allowable depletions (Doorenbos and Pruitt 1977) are expressed as a percentage of the available water (table 3). For most crops, an allowable depletion of 50% is used. 
-![Allowable moisture depletions](http://ucce.ucdavis.edu/files/repository/calag/tab5403p39bthumb.jpg)
+![Allowable moisture depletions](file:///home/ataral/Documents/miscellaneous/images/Screenshot%20from%202015-04-09%2012:58:10.png)
+
 Soil moisture content can help identify problems in irrigation water management that might affect crop yield or water use.

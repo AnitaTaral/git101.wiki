@@ -41,6 +41,8 @@ This application helps to users to create his account credentials such as userna
 
 
 ####Partners
+<a target="_blank" title="Future Business" href="http://www.futurebusiness.co.uk">
+                                <img style="margin-top: 50px;" class="partners-img" src="/static/landing/img/fbcc.png" alt="Future Business"></a>
 <img src="https://www.kisanhub.com/static/landing/img/acuc.png" width="161" height="115">
 
 <img src="https://www.kisanhub.com/static/landing/img/fbcc.png" width="161" height="57">

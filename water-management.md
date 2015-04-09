@@ -28,5 +28,5 @@ It keep the records about the model which is used for different parameters such 
 It keeps records about type and description of water source used in farm. 
  
 
-* [Terms related to SWBM](terms related to SWBM)
+Note: [Terms related to SWBM](terms related to SWBM)
 

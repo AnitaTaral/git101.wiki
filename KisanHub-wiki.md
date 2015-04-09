@@ -41,8 +41,10 @@ This application helps to users to create his account credentials such as userna
 
 
 ####Partners
-![a](https://www.kisanhub.com/static/landing/img/acuc.png)
-![a](https://www.kisanhub.com/static/landing/img/fbcc.png)
-![a](https://www.kisanhub.com/static/landing/img/godan.gif)
-![a](https://www.kisanhub.com/static/landing/img/catapult.png)
-![a](https://www.kisanhub.com/static/landing/img/agritech.png)
+<img src="https://www.kisanhub.com/static/landing/img/acuc.png" width="161" height="115">
+<img src="https://www.kisanhub.com/static/landing/img/fbcc.png" width="161" height="57">
+<img src="https://www.kisanhub.com/static/landing/img/godan.gif" width="161" height="59">
+<img src="https://www.kisanhub.com/static/landing/img/catapult.png" width="161" height="60">
+<img src="https://www.kisanhub.com/static/landing/img/agritech.png" width="161" height="135">
+
+

@@ -33,7 +33,7 @@ Water management application consist of soil water balance model (SWBM). It prov
 Markets application provides information about future prices, demand and supply of commodity. It also provides the monthly report of World Agricultural Demand and Supply Estimates (WASDE).
 * [Trends](trends)
 
-Trends provides latest news about agricultural commodities, weather and agronomy. It also provides twitter blogs related to agriculture.
+Trends provides latest news about agricultural commodities, weather and agronomy. It also provides twitters posts related to agriculture.
 
 * [Account Settings](account settings)
 
@@ -42,9 +42,13 @@ This application helps to users to create his account credentials such as userna
 
 ####Partners
 <img src="https://www.kisanhub.com/static/landing/img/acuc.png" width="161" height="115">
+
 <img src="https://www.kisanhub.com/static/landing/img/fbcc.png" width="161" height="57">
+
 <img src="https://www.kisanhub.com/static/landing/img/godan.gif" width="161" height="59">
+
 <img src="https://www.kisanhub.com/static/landing/img/catapult.png" width="161" height="60">
+
 <img src="https://www.kisanhub.com/static/landing/img/agritech.png" width="161" height="135">
 
 

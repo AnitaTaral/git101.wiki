@@ -10,7 +10,7 @@ Water management application consist of soil water balance model (SWBM). It prov
 ###Provides information about irrigation requirement: SWBM
 It provides information about parameters such as soil moisture depletion, effective rainfall, crop coefficient, actual evapotranspiration, reference evapotranspiration, applied irrigation, root depth in terms of plots. Users can export the output of soil water balance model in csv or pdf file.
 
-###Keep records about models to be used: SWBM options
+###Keep records about models to be used: SWBM Options
 It keep the records about the model which is used for different parameters such as:-
 * Root growth:- 
 
@@ -24,9 +24,9 @@ It keep the records about the model which is used for different parameters such 
 
                 a. Fixed percentage
                 b. USDA SCS
-###Keep information about water source: Water source
+###Keep information about water source: Water Source
 It keeps records about type and description of water source used in farm. 
  
 
-###Terms related to Soil Water Balance Model(SWBM):-
+[Terms related to SWBM](terms related to SWBM)
 

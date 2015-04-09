@@ -1,5 +1,5 @@
 ##Terms related to Soil Water Balance Model (SWBM)
-1. Soil Moisture Depletion
+1. [Soil Moisture Depletion](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#soil-moisture-depletion-smd-)
 2. Actual Evapotranspiration
 3. Reference Evapotranspiration
 4. Crop Coefficient

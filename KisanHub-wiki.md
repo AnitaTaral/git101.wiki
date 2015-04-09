@@ -41,16 +41,20 @@ This application helps to users to create his account credentials such as userna
 
 
 ####Partners
+
+<a target="_blank" title="Accelerate Cambridge" href="http://accelerate.jbs.cam.ac.uk">                                                        
+<img src="https://www.kisanhub.com/static/landing/img/acuc.png" width="161" height="115"> </a> 
+
 <a target="_blank" title="Future Business" href="http://www.futurebusiness.co.uk">
-                                <img style="margin-top: 50px;" class="partners-img" src="/static/landing/img/fbcc.png" alt="Future Business"></a>
-<img src="https://www.kisanhub.com/static/landing/img/acuc.png" width="161" height="115">
+<img src="https://www.kisanhub.com/static/landing/img/fbcc.png" width="161" height="57"></a>
 
-<img src="https://www.kisanhub.com/static/landing/img/fbcc.png" width="161" height="57">
+<a target="_blank" href="http://godan.info/" title="GODAN">
+<img src="https://www.kisanhub.com/static/landing/img/godan.gif" width="161" height="59"></a>
 
-<img src="https://www.kisanhub.com/static/landing/img/godan.gif" width="161" height="59">
+<a target="_blank" href="https://sa.catapult.org.uk/" title="Satellite Application Catapult">
+<img src="https://www.kisanhub.com/static/landing/img/catapult.png" width="161" height="60"></a>
 
-<img src="https://www.kisanhub.com/static/landing/img/catapult.png" width="161" height="60">
-
-<img src="https://www.kisanhub.com/static/landing/img/agritech.png" width="161" height="135">
+<a target="_blank" title="Eastern AgriTech Grants" href="http://www.gcgp.co.uk/agri-tech-grants/">
+<img src="https://www.kisanhub.com/static/landing/img/agritech.png" width="161" height="135"></a>
 
 

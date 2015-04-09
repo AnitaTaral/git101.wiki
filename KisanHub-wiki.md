@@ -41,4 +41,8 @@ This application helps to users to create his account credentials such as userna
 
 
 ####Partners
-
+![a](https://www.kisanhub.com/static/landing/img/acuc.png)
+![a](https://www.kisanhub.com/static/landing/img/fbcc.png)
+![a](https://www.kisanhub.com/static/landing/img/godan.gif)
+![a](https://www.kisanhub.com/static/landing/img/catapult.png)
+![a](https://www.kisanhub.com/static/landing/img/agritech.png)

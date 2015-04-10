@@ -268,11 +268,12 @@ It keep the records about the model which is used for different parameters such 
 
                 a. Fixed percentage
                 b. USDA SCS
+
 ###Keep information about water source: Water Source
 It keeps records about type and description of water source used in farm. 
  
 
-Note: [Terms related to SWBM](https://github.com/AnitaTaral/git101/wiki/KisanHub#terms-related-to-SWBM-(SWBM))
+Note: [Terms related to SWBM](https://github.com/AnitaTaral/git101/wiki/KisanHub#terms-related-to-soil-water-balance-model-swbm)
 
 
 
@@ -425,4 +426,3 @@ These can be done individually or a combine harvester can be used to perform the
 ####Irrigation requirement
 * Irrigation requirement is the total quantity of water applied to the land surface in supplement to the water supplied through rainfall and soil profile to meet the water needs of crops for optimum growth.
 * It is determined by subtracting effective rainfall from crop water requirement.
-

@@ -2,10 +2,11 @@
 1. [Soil Moisture Depletion](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#soil-moisture-depletion-smd-)
 2. Evapotranspiration
 3. Reference Evapotranspiration
-4. Actual Crop Evapotranspiration
-5. Crop Coefficient
-6. Effective Rain
-7. Irrigation Requirement
+4. Crop Coefficient
+5. Actual Crop Evapotranspiration
+6. Crop Water Requirement
+7. Effective Rain
+8. Irrigation Requirement
 
 ####Soil Moisture Depletion (SMD):-
 * SMD is the percentage of the maximum amount of water the soil can hold that has already been used by the plant. The percent available water is the percentage of that same maximum amount that remains.
@@ -41,13 +42,21 @@
 
 #####Figure1. Crop coefficients (Kc) vary according to plant growth stage [(Kc)ini: crop coefficient for initial growth stage; (Kc)dev: coefficient for plant development stage; (Kc)mid: coefficient for mid season; and (Kc)end: coefficient toward the end of the season].
 
-####Actual Crop Evapotranspiration:
+####Actual Crop Evapotranspiration
 * The crop evapotranspiration differs distinctly from the reference evapotranspiration (ETo) as the ground cover, canopy properties and aerodynamic resistance of the crop are different from grass.
 * In the crop coefficient approach, crop evapotranspiration is calculated by multiplying ETo by Kc.
 
-####Effective Rain: Amount of rainfa
+####Crop Water Requirement
+*It is amount of water required to compensate the evapotranspiration loss from the cropped field and metabolic activities of crop.
+* Theoretically, crop water requirement and crop evapotranspiration are considered as similar terms. But there is approximately 3 to 4 % of variation between them.
+
+####Effective Rain: Amount of rainfall available for plant use
 * Effective rainfall refers to the percentage of rainfall which becomes available to plants and crops. 
 * It considers losses due to runoff, evaporation and deep percolation. 
 * It helps to estimate irrigation requirement.
 
 ####Irrigation requirement
+* Irrigation requirement is the total quantity of water applied to the land surface in supplement to the water supplied through rainfall and soil profile to meet the water needs of crops for optimum growth.
+* It is determined by subtracting effective rainfall from crop water requirement.
+
+

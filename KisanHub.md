@@ -1,4 +1,4 @@
-##KisanHub : Cloud based software
+##KisanHub 
 
 KisanHub is decision support tool which is integrated data analytics and monitoring for farmers and growers. KisanHub is easy to use and indispensible to profitable precision farming. 
 
@@ -19,23 +19,23 @@ Our vision is to make KisanHub as an operating system of the farm and aggregate 
 
 ####KisanHub has six applications
 
-* [Field and Crop Recording](field and crop recording app)
+* [Field and Crop Recording](https://github.com/AnitaTaral/git101/wiki/KisanHub#field-and-Crop-Recording)
 
 This  application helps a farmer to keep records of farming operations and summaries expenses required for them.
-* [Weather](weather)
+* [Weather](https://github.com/AnitaTaral/git101/wiki/KisanHub#weather-application)
 
 Weather application provides hourly field-level updates & five-day forecasts on rainfall, temperature, humidity,wind speed, cloud cover and dew point. Users can export weather data in csv or pdf format.
-* [Water Management](water management)
+* [Water Management](https://github.com/AnitaTaral/git101/wiki/KisanHub#water-management)
 
 Water management application consist of soil water balance model (SWBM). It provides information about daily irrigation requirement for field.
-* [Markets](markets)
+* [Markets](https://github.com/AnitaTaral/git101/wiki/KisanHub#markets)
 
 Markets application provides information about future prices, demand and supply of commodity. It also provides the monthly report of World Agricultural Demand and Supply Estimates (WASDE).
-* [Trends](trends)
+* [Trends](https://github.com/AnitaTaral/git101/wiki/KisanHub#trends)
 
 Trends provides latest news about agricultural commodities, weather and agronomy. It also provides twitters posts related to agriculture.
 
-* [Account Settings](account settings)
+* [Account Settings](https://github.com/AnitaTaral/git101/wiki/KisanHub#account settings)
 
 This application helps to users to create his account credentials such as username, password, profile and permissions to other users.
 
@@ -66,26 +66,25 @@ This application helps to users to create his account credentials such as userna
 
 This  application helps a farmer to keep records of farming operations and summaries expenses required for them.
 
-[Farming Operations](https://github.com/AnitaTaral/git101/wiki/farming_operations)
+[Farming Operations](https://github.com/AnitaTaral/git101/wiki/KisanHub/#farming-operations)
 
 ### The field and crop recording application has the following features:-
 
-1. [Farm](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-records-about-credentials-of-the-farm-farm)
-2. [Field](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-information-about-field-operations-field)
-3. [Inventory](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#store-the-information-about-quantity-of-products-stored-and-warehouses-inventory)
-4. [Farm equipment](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-details-about--farm-equipments-used-farm-equipment)
-5. [Reports](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#summary-of-farm-details-crop-rotation-and-expenses-reports)
-
+1. [Farm](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-records-about-credentials-of-the-farm-farm)
+2. [Field](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-field-operations-field)
+3. [Inventory](https://github.com/AnitaTaral/git101/wiki/KisanHub#store-the-information-about-quantity-of-products-stored-and-warehouses-inventory)
+4. [Farm equipment](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-details-about--farm-equipments-used-farm-equipment)
+5. [Reports](https://github.com/AnitaTaral/git101/wiki/KisanHub#summary-of-farm-details-crop-rotation-and-expenses-reports)
 
 ###Keep records about credentials of the farm: Farm
 
 It  consist of following features:-
 
-* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#create-farm-on-google-map-add-and-edit)
-* [Profile](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-details-about-a-farmer-profile)
-* [Assurance](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#details-about-farm-certification-assurance)
-* [Emergency](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#keep-records-of-emergency-contact-details-emergency)
-* [Settings](https://github.com/AnitaTaral/git101/wiki/Field-and-crop-recording-app#details-about-farm-staff-and-warehouses-settings)
+* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/KisanHub#create-farm-on-google-map-add-and-edit)
+* [Profile](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-details-about-a-farmer-profile)
+* [Assurance](https://github.com/AnitaTaral/git101/wiki/KisanHub#details-about-farm-certification-assurance)
+* [Emergency](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-records-of-emergency-contact-details-emergency)
+* [Settings](https://github.com/AnitaTaral/git101/wiki/KisanHub#details-about-farm-staff-and-warehouses-settings)
 
 #####Create farm on Google map: Add and Edit
 
@@ -115,10 +114,10 @@ It keeps the information of a farm staff, weather station and warehouses used.
 
 Field has the following features:-
 
-* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#create-field-boundaries-add-and-edit)
-* [Crop](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-sowing-operation-crop)
-* [Recommendation](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-products-recommended-during-farming-operations-recommendation)
-* [Operation](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-all-farming-operations-operation)
+* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/KisanHub#create-field-boundaries-add-and-edit)
+* [Crop](https://github.com/AnitaTaral/git101/wiki/KisanHub#details-about-sowing-operation-crop)
+* [Recommendation](https://github.com/AnitaTaral/git101/wiki/KisanHub#details-about-products-recommended-during-farming-operations-recommendation)
+* [Operation](https://github.com/AnitaTaral/git101/wiki/KisanHub#details-about-all-farming-operations-operation)
 
 #####Create field boundaries: Add and Edit
 
@@ -140,10 +139,10 @@ It keeps the records of all the operations consisting of sowing, irrigation, fer
 
 Inventory stores the information about the quantity of products (seed, fertiliser and pesticide) stored and warehouses. It consist of the following features:-
 
-* [Add and Edit store](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-warehouses-where-products-are-stored-add-and-edit-store)
-* [Fertiliser product](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-fertiliser-product-fertiliser-product)
-* [Pesticide product](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-pesticide-product-pesticide-product)
-* [Seed](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-seed-seed)
+* [Add and Edit store](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-warehouses-where-products-are-stored-add-and-edit-store)
+* [Fertiliser product](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-fertiliser-product-fertiliser-product)
+* [Pesticide product](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-pesticide-product-pesticide-product)
+* [Seed](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-seed-seed)
 
 #####Keep information about warehouses where products are stored: Add and Edit store
 
@@ -165,8 +164,8 @@ It records the purchase details and size, date of purchase, number of units purc
 
 It keeps all details about a farm equipments used in the field. It consist of following features:-
 
-* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-farm-equipments-add-and-edit)
-* [Maintenance](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#keep-information-about-maintenance-of-farm-equipment-maintenance)
+* [Add and Edit](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-farm-equipments-add-and-edit)
+* [Maintenance](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-maintenance-of-farm-equipment-maintenance)
 
 #####Keep information about farm equipments: Add and Edit
 
@@ -179,10 +178,10 @@ It records the type, registration number, capacity, power required, supplier, da
 
 It consist of following features:-
 
-* [Farm](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#all-details-about-farm-and-fields-farm)
-* [Crop Rotation](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#give-information-about-cropping-pattern-crop-rotation)
-* [Fertiliser](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#details-about-fertiliser-used-fertiliser)
-* [Expense](https://github.com/AnitaTaral/git101/wiki/field%20and%20crop%20recording%20app#information-about-the-investment-expense)
+* [Farm](https://github.com/AnitaTaral/git101/wiki/KisanHub#all-details-about-farm-and-fields-farm)
+* [Crop Rotation](https://github.com/AnitaTaral/git101/wiki/KisanHub#give-information-about-cropping-pattern-crop-rotation)
+* [Fertiliser](https://github.com/AnitaTaral/git101/wiki/KisanHub#details-about-fertiliser-used-fertiliser)
+* [Expense](https://github.com/AnitaTaral/git101/wiki/KisanHub#information-about-the-investment-expense)
 
 
 
@@ -280,8 +279,8 @@ Weather application provides hourly field-level updates & five-day forecasts on 
 
 ### The weather application has the following features:-
 
-1. [Field Weather](https://github.com/AnitaTaral/git101/wiki/weather#provides-forecast-and-actual-weather-information-field-weather)
-2. [Regional Climate](https://github.com/AnitaTaral/git101/wiki/weather#provides-regional-weather-information-regional-climate)
+1. [Field Weather](https://github.com/AnitaTaral/git101/wiki/KisanHub#provides-forecast-and-actual-weather-information-field-weather)
+2. [Regional Climate](https://github.com/AnitaTaral/git101/wiki/KisanHub#provides-regional-weather-information-regional-climate)
 
 ###Provides forecast and actual weather information: Field Weather
 The actual and forecast weather information is provided from two different data providers. This helps farmers to plan their day-to-day field activities.
@@ -316,9 +315,9 @@ It provides monthly and annual summary of weather data.
 Water management application consist of soil water balance model (SWBM). It provides information about daily irrigation requirement of field.
 
 ###The water management application has following features:-
-1. [SWBM](https://github.com/AnitaTaral/git101/wiki/water-management#provides-information-about-irrigation-requirement-swbm)
-2. [SWBM Options](https://github.com/AnitaTaral/git101/wiki/water-management#keep-records-about-models-to-be-used-swbm-options)
-3. [Source](https://github.com/AnitaTaral/git101/wiki/water-management#keep-information-about-water-source-water-source)
+1. [SWBM](https://github.com/AnitaTaral/git101/wiki/KisanHub#provides-information-about-irrigation-requirement-swbm)
+2. [SWBM Options](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-records-about-models-to-be-used-swbm-options)
+3. [Source](https://github.com/AnitaTaral/git101/wiki/KisanHub#keep-information-about-water-source-water-source)
 
 ###Provides information about irrigation requirement: SWBM
 It provides information about parameters such as soil moisture depletion, effective rainfall, crop coefficient, actual evapotranspiration, reference evapotranspiration, applied irrigation, root depth in terms of plots. Users can export the output of soil water balance model in csv or pdf file.
@@ -344,14 +343,14 @@ It keeps records about type and description of water source used in farm.
 Note: [Terms related to SWBM](terms related to SWBM)
 
 ##Terms related to Soil Water Balance Model (SWBM)
-1. [Soil Moisture Depletion](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#soil-moisture-depletion-smd-)
-2. [Evapotranspiration](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#evapotranspiration)
+1. [Soil Moisture Depletion](https://github.com/AnitaTaral/git101/wiki/KisanHub#soil-moisture-depletion-smd-)
+2. [Evapotranspiration](https://github.com/AnitaTaral/git101/wiki/KisanHub#evapotranspiration)
 3. [Reference Evapotranspiration](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#reference-evapotranspiration-an-indicator-of-atmospheric-demand-for-water)
-4. [Crop Coefficient](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#crop-coefficient)
-5. [Actual Crop Evapotranspiration](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#actual-crop-evapotranspiration)
-6. [Crop Water Requirement](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#crop-water-requirement)
-7. [Effective Rain](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#effective-rain-amount-of-rainfall-available-for-plant-use)
-8. [Irrigation Requirement](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#irrigation-requirement)
+4. [Crop Coefficient](https://github.com/AnitaTaral/git101/wiki/KisanHub#crop-coefficient)
+5. [Actual Crop Evapotranspiration](https://github.com/AnitaTaral/git101/wiki/terms-KisanHub#actual-crop-evapotranspiration)
+6. [Crop Water Requirement](https://github.com/AnitaTaral/git101/wiki/KisanHub#crop-water-requirement)
+7. [Effective Rain](https://github.com/AnitaTaral/git101/wiki/KisanHub#effective-rain-amount-of-rainfall-available-for-plant-use)
+8. [Irrigation Requirement](https://github.com/AnitaTaral/git101/wiki/KisanHub#irrigation-requirement)
 
 ####Soil Moisture Depletion (SMD):-
 * SMD is the percentage of the maximum amount of water the soil can hold that has already been used by the plant. The percent available water is the percentage of that same maximum amount that remains.
@@ -425,5 +424,4 @@ This application helps to users to create his account credentials such as userna
 3. Personal Profile
 4. Permissions
 5. API
-
 

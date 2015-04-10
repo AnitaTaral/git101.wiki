@@ -32,4 +32,4 @@
 * The evapotranspiration rate from a reference surface is called the reference crop evapotranspiration or reference evapotranspiration and is denoted as ETo.
 * The reference surface is a hypothetical reference crop with an assumed crop height of 0.12 m (4.72 in), a fixed surface resistance of 70 sec m-1 (70 sec 3.2ft-1) and an albedo of 0.23, closely resembling the evapotranspiration from an extensive surface of green grass of uniform height, actively growing, well-watered, and completely shading the ground.
 * Reference evapotranspiration was introduced to study the evaporative demand of the atmosphere independently of crop type, crop development and management practices.
-* The only factors affecting ETo are climatic parameters. The FAO Penman-Monteith method is widely used to calculate reference evapotranspiration.
+* The only factors affecting ETo are climatic parameters. The FAO Penman-Monteith method is widely used to calculate reference evapotranspiration. [See link](http://www.fao.org/docrep/x0490e/x0490e04.htm)

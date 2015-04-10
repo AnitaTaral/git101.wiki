@@ -19,7 +19,7 @@ Our vision is to make KisanHub as an operating system of the farm and aggregate 
 
 ####KisanHub has six applications
 
-* [Field and Crop Recording](https://github.com/AnitaTaral/git101/wiki/KisanHub#field-and-Crop-Recording)
+* [Field and Crop Recording](https://github.com/AnitaTaral/git101/wiki/KisanHub#field-and-crop-recording-application)
 
 This  application helps a farmer to keep records of farming operations and summaries expenses required for them.
 * [Weather](https://github.com/AnitaTaral/git101/wiki/KisanHub#weather-application)
@@ -28,14 +28,14 @@ Weather application provides hourly field-level updates & five-day forecasts on 
 * [Water Management](https://github.com/AnitaTaral/git101/wiki/KisanHub#water-management)
 
 Water management application consist of soil water balance model (SWBM). It provides information about daily irrigation requirement for field.
-* [Markets](https://github.com/AnitaTaral/git101/wiki/KisanHub#markets)
+* [Markets](https://github.com/AnitaTaral/git101/wiki/KisanHub#markets-application)
 
 Markets application provides information about future prices, demand and supply of commodity. It also provides the monthly report of World Agricultural Demand and Supply Estimates (WASDE).
-* [Trends](https://github.com/AnitaTaral/git101/wiki/KisanHub#trends)
+* [Trends](https://github.com/AnitaTaral/git101/wiki/KisanHub#trends-application)
 
 Trends provides latest news about agricultural commodities, weather and agronomy. It also provides twitters posts related to agriculture.
 
-* [Account Settings](https://github.com/AnitaTaral/git101/wiki/KisanHub#account settings)
+* [Account Settings](https://github.com/AnitaTaral/git101/wiki/KisanHub#account-settings)
 
 This application helps to users to create his account credentials such as username, password, profile and permissions to other users.
 
@@ -205,74 +205,6 @@ It gives the crop-wise expense required for the planting, fertilizer and pestici
 
 
 
- ###The different farming operations are :-
-
-1. Tillage
-2. Soil Analysis
-3. Sowing
-4. Irrigation
-5. Fertiliser
-6. Pesticide
-7. Harvesting
-
-####The mechanical manipulation of soil: Tillage
-
-Tillage is mechanical manipulation of soil (For example:- ploughing, digging). 
-It inverts and aerates the soil layer. So it helps for better germination and growth of crops. 
-It is done before drilling or planting of crops.
-
-####The testing of field soil to know soil properties: Soil Analysis
-
-Soil analysis is testing of field soil to know soil properties. Soil analysis results helps to decide which crop gives better yield in field. It also helps for providing fertiliser product and their recommendation. It is done at an interval of six months or a year. 
-
-####Sowing of seeds in field: Sowing
-
-Sowing is generally done by two methods.
-
-* Drilling
-* Planting
-
-Drilling is the placing of seeds in soil and covering them again by soil. 
-
-When planting:-
-
-1. The seeds are germinated first in nursery.
-2. Seedlings are then transplant into the field. 
-
-Fertilisers may be applied at the time of sowing.
-
-Sometimes water may be applied before sowing for the better germination of seeds.
-
-####Artificial application of water to crop: Irrigation
-
-Irrigation is the artificial process of applying water to crop which enhances crop growth and increases yield. 
-Water is applied at an intervals according to crop water requirement and weather conditions.
-
-####Process of applying chemicals to increase soil fertility: Fertiliser
-
-Fertiliser application is process of applying chemicals to increase soil fertility. It  provides nutrients to crop. It enhances the growth of crop and increases crop yield.
-
-####Applied to protect crops from diseases: Pesticide
-
-Pesticides are applied in the form of powder or spray to protect a plant from diseases.
-
-####The process of  collecting mature crop from field: Harvesting
-
-Harvesting is the process of collecting the mature crop from the field. 
-
-Harvesting activities include:- 
-
-* Cutting 
-* Stacking 
-* Handling
-* Threshing
-* Cleaning
-* Hauling
-
-These can be done individually or a combine harvester can be used to perform the operations simultaneously.
-
-
-
 ## Weather Application
 
 Weather application provides hourly field-level updates & five-day forecasts on rainfall, temperature, humidity,wind speed, cloud cover and dew point. Users can export weather data in csv or pdf format.
@@ -340,7 +272,97 @@ It keep the records about the model which is used for different parameters such 
 It keeps records about type and description of water source used in farm. 
  
 
-Note: [Terms related to SWBM](terms related to SWBM)
+Note: [Terms related to SWBM](https://github.com/AnitaTaral/git101/wiki/KisanHub#terms-related-to-SWBM-(SWBM))
+
+
+
+## Trends application
+
+Trends provides news about agricultural commodities, weather and agronomy. It also provides twitter blogs related to agriculture.
+
+### Trends application has following features:-
+1. Twitter
+2. Commodities
+3. Generic
+
+##Account Settings
+
+This application helps to users to create his account credentials such as username,password, profile and permissions to other users.
+
+###This application has following features:-
+1. Account Settings
+2. Dashboard Settings
+3. Personal Profile
+4. Permissions
+5. API
+
+
+##Farming Operations
+###The different farming operations are :-
+
+1. Tillage
+2. Soil Analysis
+3. Sowing
+4. Irrigation
+5. Fertiliser
+6. Pesticide
+7. Harvesting
+
+####The mechanical manipulation of soil: Tillage
+
+Tillage is mechanical manipulation of soil (For example:- ploughing, digging). 
+It inverts and aerates the soil layer. So it helps for better germination and growth of crops. 
+It is done before drilling or planting of crops.
+
+####The testing of field soil to know soil properties: Soil Analysis
+
+Soil analysis is testing of field soil to know soil properties. Soil analysis results helps to decide which crop gives better yield in field. It also helps for providing fertiliser product and their recommendation. It is done at an interval of six months or a year. 
+
+####Sowing of seeds in field: Sowing
+
+Sowing is generally done by two methods.
+
+* Drilling
+* Planting
+
+Drilling is the placing of seeds in soil and covering them again by soil. 
+
+When planting:-
+
+1. The seeds are germinated first in nursery.
+2. Seedlings are then transplant into the field. 
+
+Fertilisers may be applied at the time of sowing.
+
+Sometimes water may be applied before sowing for the better germination of seeds.
+
+####Artificial application of water to crop: Irrigation
+
+Irrigation is the artificial process of applying water to crop which enhances crop growth and increases yield. 
+Water is applied at an intervals according to crop water requirement and weather conditions.
+
+####Process of applying chemicals to increase soil fertility: Fertiliser
+
+Fertiliser application is process of applying chemicals to increase soil fertility. It  provides nutrients to crop. It enhances the growth of crop and increases crop yield.
+
+####Applied to protect crops from diseases: Pesticide
+
+Pesticides are applied in the form of powder or spray to protect a plant from diseases.
+
+####The process of  collecting mature crop from field: Harvesting
+
+Harvesting is the process of collecting the mature crop from the field. 
+
+Harvesting activities include:- 
+
+* Cutting 
+* Stacking 
+* Handling
+* Threshing
+* Cleaning
+* Hauling
+
+These can be done individually or a combine harvester can be used to perform the operations simultaneously.
 
 ##Terms related to Soil Water Balance Model (SWBM)
 1. [Soil Moisture Depletion](https://github.com/AnitaTaral/git101/wiki/KisanHub#soil-moisture-depletion-smd-)
@@ -403,25 +425,4 @@ Note: [Terms related to SWBM](terms related to SWBM)
 ####Irrigation requirement
 * Irrigation requirement is the total quantity of water applied to the land surface in supplement to the water supplied through rainfall and soil profile to meet the water needs of crops for optimum growth.
 * It is determined by subtracting effective rainfall from crop water requirement.
-
-
-## Trends application
-
-Trends provides news about agricultural commodities, weather and agronomy. It also provides twitter blogs related to agriculture.
-
-### Trends application has following features:-
-1. Twitter
-2. Commodities
-3. Generic
-
-##Account Settings
-
-This application helps to users to create his account credentials such as username,password, profile and permissions to other users.
-
-###This application has following features:-
-1. Account Settings
-2. Dashboard Settings
-3. Personal Profile
-4. Permissions
-5. API
 

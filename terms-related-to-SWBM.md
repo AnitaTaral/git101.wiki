@@ -4,9 +4,9 @@
 3. [Reference Evapotranspiration](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#reference-evapotranspiration-an-indicator-of-atmospheric-demand-for-water)
 4. [Crop Coefficient](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#crop-coefficient)
 5. [Actual Crop Evapotranspiration](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#actual-crop-evapotranspiration)
-6. Crop Water Requirement(https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#crop-water-requirement)
-7. Effective Rain(https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#effective-rain-amount-of-rainfall-available-for-plant-use)
-8. Irrigation Requirement(https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#irrigation-requirement)
+6. [Crop Water Requirement](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#crop-water-requirement)
+7. [Effective Rain](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#effective-rain-amount-of-rainfall-available-for-plant-use)
+8. [Irrigation Requirement](https://github.com/AnitaTaral/git101/wiki/terms-related-to-SWBM#irrigation-requirement)
 
 ####Soil Moisture Depletion (SMD):-
 * SMD is the percentage of the maximum amount of water the soil can hold that has already been used by the plant. The percent available water is the percentage of that same maximum amount that remains.

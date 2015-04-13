@@ -58,7 +58,7 @@ This application helps to users to create his account credentials such as userna
 
 
 
-##Field and Crop Recording Application
+- ##Field and Crop Recording Application
 
 This  application helps a farmer to keep records of farming operations and summaries expenses required for them.
 
@@ -181,8 +181,6 @@ It consist of following features:-
 
 
 
-
-
 #####All details about farm and fields: Farm
 
 It gives the farm name, location, farm area, field name, current crop, field area and soil type.
@@ -201,7 +199,7 @@ It gives the crop-wise expense required for the planting, fertilizer and pestici
 
 
 
-## Weather Application
+- ## Weather Application
 
 Weather application provides hourly field-level updates & five-day forecasts on rainfall, temperature, humidity,wind speed, cloud cover and dew point. Users can export weather data in csv or pdf format.
 
@@ -272,21 +270,29 @@ It keeps records about type and description of water source used in farm.
 Note: [Terms related to SWBM](https://github.com/AnitaTaral/git101/wiki/KisanHub#terms-related-to-soil-water-balance-model-swbm)
 
 
+- ##Markets Application
+Markets application provides information about future prices, demand and supply of commodity. It also provides the monthly report of World Agricultural Demand and Supply Estimates (WASDE).
 
-## Trends application
+####This application has following features:-
+1. Future
+2. Updates
+3. WASDE
+
+
+- ## Trends application
 
 Trends provides news about agricultural commodities, weather and agronomy. It also provides twitter blogs related to agriculture.
 
-### Trends application has following features:-
+#### Trends application has following features:-
 1. Twitter
 2. Commodities
 3. Generic
 
-##Account Settings
+- ##Account Settings
 
 This application helps to users to create his account credentials such as username,password, profile and permissions to other users.
 
-###This application has following features:-
+####This application has following features:-
 1. Account Settings
 2. Dashboard Settings
 3. Personal Profile
